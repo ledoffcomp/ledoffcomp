@@ -43,7 +43,7 @@ jobs:
 
           lines = []
           for r in repos:
-              if r["name"] == owner or r.get("fork"):
+              if r["name"] in (owner, "simple-retail") or r.get("fork"):
                   continue
               lang = f" (`{r['language']}`)" if r.get("language") else ""
               desc = f" — {r['description']}" if r.get("description") else ""
