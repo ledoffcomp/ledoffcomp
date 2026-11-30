@@ -59,7 +59,7 @@
 ## 📦 Публичные репозитории GitHub (автообновление)
 
 <!-- REPOS:START -->
-- [ledoffcomp/LanFixer](https://github.com/ledoffcomp/LanFixer) — Портативная утилита диагностики и ремонта локальной сети и сетевых принтеров Windows (`C#`)
+- [ledoffcomp/LanFixer](https://github.com/ledoffcomp/LanFixer)
 <!-- REPOS:END -->
 
 ---
