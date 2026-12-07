@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .env { transform-origin: 16px 16px; animation: bob 2.6s ease-in-out infinite; }
+    .dot { animation: ping 2s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+    @keyframes ping { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#334155"/>
+  <g class="env">
+    <rect x="6" y="9" width="20" height="14" rx="2.5" fill="none" stroke="#F8FAFC" stroke-width="2"/>
+    <path d="M7 10.5l9 6.5 9-6.5" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle class="dot" cx="25" cy="8" r="2.6" fill="#38BDF8"/>
+</svg>

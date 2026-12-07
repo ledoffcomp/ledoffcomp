@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .bolt { transform-origin: 16px 16px; animation: zap 1.9s ease-in-out infinite; }
+    @keyframes zap { 0%,100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#EA580C"/>
+  <polygon class="bolt" points="18,5 9.5,17.5 15.8,17.5 14,27 22.5,14.5 16.2,14.5" fill="#FEF08A"/>
+</svg>

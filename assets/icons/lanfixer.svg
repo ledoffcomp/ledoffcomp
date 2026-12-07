@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .sig { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#1E293B"/>
+  <line x1="16" y1="9" x2="10" y2="22" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="16" y1="9" x2="22" y2="22" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="10" y1="22" x2="22" y2="22" stroke="#38BDF8" stroke-width="2" class="sig"/>
+  <circle cx="16" cy="9" r="3.2" fill="#22C55E"/>
+  <circle cx="10" cy="22" r="3" fill="#60A5FA"/>
+  <circle cx="22" cy="22" r="3" fill="#60A5FA"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .cap { transform-origin: 16px 14px; animation: tilt 2.8s ease-in-out infinite; }
+    @keyframes tilt { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-4deg); } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#4F46E5"/>
+  <g class="cap">
+    <polygon points="16,7 27,12.5 16,18 5,12.5" fill="#FFFFFF"/>
+    <path d="M10 15.8v4.8c0 1.8 2.7 3.4 6 3.4s6-1.6 6-3.4v-4.8l-6 3-6-3z" fill="#C7D2FE"/>
+    <line x1="25" y1="13.5" x2="25" y2="21" stroke="#FDE047" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .bag { transform-origin: 16px 16px; animation: sway 2.6s ease-in-out infinite; }
+    @keyframes sway { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(3.5deg); } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#7C3AED"/>
+  <g class="bag">
+    <path d="M12 12v-1.5a4 4 0 0 1 8 0V12" fill="none" stroke="#DDD6FE" stroke-width="2"/>
+    <rect x="8" y="12" width="16" height="13" rx="2.5" fill="#FFFFFF"/>
+    <circle cx="13" cy="16" r="1.2" fill="#7C3AED"/>
+    <circle cx="19" cy="16" r="1.2" fill="#7C3AED"/>
+  </g>
+</svg>

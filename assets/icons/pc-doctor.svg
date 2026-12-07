@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .spark { transform-origin: 16px 15px; animation: glow 2s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { transform: scale(0.92); opacity: 0.85; } 50% { transform: scale(1.12); opacity: 1; } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#0F172A"/>
+  <path d="M16 4.5L25 8v7.5c0 5.6-3.8 10-9 12-5.2-2-9-6.4-9-12V8l9-3.5z" fill="#1D4ED8" stroke="#60A5FA" stroke-width="1.4"/>
+  <path class="spark" d="M16 9.5l1.5 3.8 3.8 1.5-3.8 1.5L16 20l-1.5-3.7-3.8-1.5 3.8-1.5L16 9.5z" fill="#FDE047"/>
+</svg>

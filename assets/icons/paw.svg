@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .paw { transform-origin: 16px 17px; animation: hop 2.2s ease-in-out infinite; }
+    @keyframes hop { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.8px); } }
+  </style>
+  <rect width="32" height="32" rx="8" fill="#EC4899"/>
+  <g class="paw" fill="#FFFFFF">
+    <circle cx="10.5" cy="13" r="2.3"/>
+    <circle cx="15.8" cy="10.5" r="2.3"/>
+    <circle cx="21.5" cy="13" r="2.3"/>
+    <path d="M16 15c-3.3 0-5.8 2.4-5.8 5 0 2 1.6 3.5 3.7 3.5 1 0 1.6-.3 2.1-.3s1.1.3 2.1.3c2.1 0 3.7-1.5 3.7-3.5 0-2.6-2.5-5-5.8-5z"/>
+  </g>
+</svg>
