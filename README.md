@@ -64,7 +64,7 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://ledovskoyai.ru/ittop/">
-        <img src="./assets/previews/classops-ad.svg" alt="ClassOps AD" width="100%" />
+        <img src="./assets/previews/classops-ad.png" alt="ClassOps AD" width="100%" />
       </a><br/>
       <strong>ClassOps AD</strong><br/>
       <sub>3D-панель управления классами (120 ПК), WinRM и ИИ-консоль</sub><br/>
@@ -72,7 +72,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <a href="http://166.1.18.101:8080/">
-        <img src="./assets/previews/energy-access.svg" alt="Энергия Доступ" width="100%" />
+        <img src="./assets/previews/energy-access.png" alt="Энергия Доступ" width="100%" />
       </a><br/>
       <strong>Энергия Доступ</strong><br/>
       <sub>Удалённый доступ филиалов, сеть и камеры (RBAC)</sub><br/>
@@ -80,7 +80,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://ledovskoyai.ru">
-        <img src="./assets/previews/ledovskoyai.svg" alt="ledovskoyai.ru" width="100%" />
+        <img src="./assets/previews/ledovskoyai.png" alt="ledovskoyai.ru" width="100%" />
       </a><br/>
       <strong>ledovskoyai.ru</strong><br/>
       <sub>ИИ-помощник, калькулятор сметы и онлайн-оплата</sub><br/>
