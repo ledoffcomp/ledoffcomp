@@ -33,21 +33,25 @@
 | :--- | :--- | :--- |
 | <img src="./assets/icons/remote.svg" width="20" height="20" align="absmiddle" /> **ClassOps AD (Управление классами)** | Веб-платформа централизованного управления парком учебных классов Active Directory (6 аудиторий × 20 ПК): 3D-планы с тепловыми слоями CPU/ПО, топология WinRM, палитра `Ctrl + K` и ИИ-консоль PowerShell с фильтром Guardrails. | [Открыть демо](https://ledovskoyai.ru/ittop/) · [Код](https://github.com/ledoffcomp/classops-ad) |
 | <img src="./assets/icons/coffee-pos.svg" width="20" height="20" align="absmiddle" /> **Касса Кофейни (Coffee POS)** | Современная офлайн-касса (PWA для Windows и Android) для кофейни навынос: меню с фото и модификаторами, оплата Нал / Карта / СБП, сканер штрихкодов, бонусная программа, смены, инкассация и печать чеков 80 мм *(в активном развитии)*. | [Код и описание](https://github.com/ledoffcomp/coffee-kassa-pos) |
-- <img src="./assets/icons/remote.svg" width="18" height="18" align="absmiddle" /> **Энергия Доступ** — внутренняя система удалённого доступа к компьютерам филиалов, проверки локальной сети и просмотра камер видеонаблюдения с разграничением прав сотрудников. 👉 [Открыть демо](http://[166.1.18.101:8080]) *(логин: `admin`, пароль: `admin123`)*
-- <img src="./assets/icons/globe.svg" width="18" height="18" align="absmiddle" /> **[ledovskoyai.ru](https://ledovskoyai.ru)** — мой личный сайт-витрина с примером работы ИИ-помощника, калькулятором сметы и приёмом онлайн-оплат.
-- <img src="./assets/icons/shop.svg" width="18" height="18" align="absmiddle" /> **[lelaev.ru](https://lelaev.ru)** — интернет-магазин и методический центр с интерактивными 3D-моделями товаров, расчётом доставки СДЭК и онлайн-оплатой с фискальными чеками.
+| <img src="./assets/icons/remote.svg" width="20" height="20" align="absmiddle" /> **Энергия Доступ** | Внутренняя система удалённого доступа к компьютерам филиалов, проверки локальной сети и просмотра камер видеонаблюдения с разграничением прав сотрудников *(логин: `admin`, пароль: `admin123`)*. | [Открыть демо](http://166.1.18.101:8080/) |
+| <img src="./assets/icons/globe.svg" width="20" height="20" align="absmiddle" /> **ledovskoyai.ru** | Личный сайт-витрина с примером работы ИИ-помощника, калькулятором сметы и приёмом онлайн-оплат. | [Открыть сайт](https://ledovskoyai.ru) |
+| <img src="./assets/icons/shop.svg" width="20" height="20" align="absmiddle" /> **lelaev.ru** | Интернет-магазин и методический центр с интерактивными 3D-моделями товаров, расчётом доставки СДЭК и онлайн-оплатой с фискальными чеками. | [Открыть сайт](https://lelaev.ru) |
 | <img src="./assets/icons/lanfixer.svg" width="20" height="20" align="absmiddle" /> **LanFixer** | Программа для офисов и системных администраторов: в один клик находит и исправляет сбои локальной сети, общих папок и сетевых принтеров Windows. | [Скачать и код](https://github.com/ledoffcomp/LanFixer) |
+
 ---
+
 ## <img src="./assets/icons/cert.svg" width="24" height="24" align="absmiddle" /> Обучение и сертификаты (2026)
 
-- **Очное (офлайн) обучение: комплексная веб-разработка с упором на серверную часть на Python** *(в процессе обучения)*
-- [Знакомство с Docker](https://stepik.org/cert/3327086) — **с отличием (84%)**
-- [Основы Git и GitHub](https://stepik.org/cert/3324108) — **с отличием (88%)**
-- [«Поколение Python»: курс для начинающих](https://stepik.org/cert/3320977)
-- «Поколение Python»: курс для продвинутых · Базы данных SQL (Stepik, 2026)
+| Курс / программа | Направление и результат | Сертификат |
+| :--- | :--- | :--- |
+| **Комплексная веб-разработка (Python)** | Очное (офлайн) обучение с упором на серверную часть *(в процессе)* | В процессе |
+| **Знакомство с Docker** | Контейнеризация сервисов и деплой · **с отличием (84%)** | [Сертификат Stepik](https://stepik.org/cert/3327086) |
+| **Основы Git и GitHub** | Версионирование кода и командная работа · **с отличием (88%)** | [Сертификат Stepik](https://stepik.org/cert/3324108) |
+| **«Поколение Python»: курс для начинающих** | Базовый синтаксис, алгоритмы и структуры данных | [Сертификат Stepik](https://stepik.org/cert/3320977) |
+| **«Поколение Python»: курс для продвинутых · SQL** | Продвинутый Python и базы данных SQL (Stepik, 2026) | В процессе |
 
 ---
 
 ## Основные инструменты (для технических специалистов)
 
-`Python` · `ИИ / LLM  · `Генерация изображений и ИИ-видеомонтаж` · `Django` · `PostgreSQL / SQLite` · `TypeScript / JavaScript` · `React / Three.js` · `C# / .NET` · `Go` · `Docker` · `Nginx` · `Linux VPS / Деплой` · `VPN (WG 3.1, VLESS Reality)` · `Linux` · `Git`
+`Python` · `ИИ / LLM` · `Генерация изображений и ИИ-видеомонтаж` · `Django` · `PostgreSQL / SQLite` · `TypeScript / JavaScript` · `React / Three.js` · `C# / .NET` · `Go` · `Docker` · `Nginx` · `Linux VPS / Деплой` · `VPN (WG 3.1, VLESS Reality)` · `Linux` · `Git`
