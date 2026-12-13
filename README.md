@@ -1,33 +1,97 @@
-# <img src="./assets/icons/spark.svg" width="30" height="30" align="absmiddle" /> Привет, я Дмитрий Ледовской
+<p align="center">
+  <img src="./assets/banner.svg" alt="Дмитрий Ледовской — AI-разработчик и универсальный IT-инженер" width="100%" />
+</p>
 
-### AI-разработчик · Универсальный IT-инженер
-
-**12+ лет практического опыта в IT-инфраструктуре → разработка ИИ-инструментов, веб-сервисов и программ для бизнеса под ключ.**
-
-<p>
-  <a href="https://ledovskoyai.ru"><img src="./assets/icons/globe.svg" width="22" height="22" align="absmiddle" /> <strong>Мой сайт (ledovskoyai.ru)</strong></a> &nbsp;·&nbsp;
-  <a href="https://t.me/ledoffcomp"><img src="./assets/icons/telegram.svg" width="22" height="22" align="absmiddle" /> <strong>Telegram (@ledoffcomp)</strong></a> &nbsp;·&nbsp;
-  <a href="https://hh.ru/resume/189f5d2fff117704180039ed1f385a4f776636"><img src="./assets/icons/hh.svg" width="22" height="22" align="absmiddle" /> <strong>Резюме на hh.ru</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:ledoffcomp@yandex.ru"><img src="./assets/icons/mail.svg" width="22" height="22" align="absmiddle" /> <strong>ledoffcomp@yandex.ru</strong></a>
+<p align="center">
+  <a href="https://ledovskoyai.ru">
+    <img src="https://img.shields.io/badge/Сайт-ledovskoyai.ru-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Сайт ledovskoyai.ru" />
+  </a>
+  <a href="https://t.me/ledoffcomp">
+    <img src="https://img.shields.io/badge/Telegram-@ledoffcomp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://hh.ru/resume/189f5d2fff117704180039ed1f385a4f776636">
+    <img src="https://img.shields.io/badge/Резюме-hh.ru-D6001C?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Резюме на hh.ru" />
+  </a>
+  <a href="mailto:ledoffcomp@yandex.ru">
+    <img src="https://img.shields.io/badge/Email-ledoffcomp@yandex.ru-0F172A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
-## <img src="./assets/icons/spark.svg" width="24" height="24" align="absmiddle" /> Кто я и чем полезен компании
+## <img src="./assets/icons/spark.svg" width="22" height="22" align="absmiddle" /> Кто я и чем полезен компании
 
-Я — универсальный специалист, который одинаково уверенно понимает и задачи бизнеса, и программный код, и реальную работу серверов, сетей и рабочих станций.
+> Универсальный инженер: одинаково уверенно понимаю задачи бизнеса, программный код и реальную работу серверов, сетей и рабочих станций.
 
-- **Внедрение ИИ в практику** — создаю умных помощников, автоматическую диагностику и обработку данных, чтобы экономить время сотрудников и убирать рутину.
-- **ИИ для визуала и видео** — активно использую нейросети для генерации изображений и видеомонтажа: умею самостоятельно закрывать задачи по оформлению продуктов, презентаций и промо-материалов.
-- **Продукты под ключ** — умею самостоятельно пройти весь путь: от идеи и удобного интерфейса до серверной логики, базы данных, настройки веб-сервера Nginx и развёртывания проектов на Linux VPS.
-- **Серверная и VPN-инфраструктура** — самостоятельно разворачиваю и администрирую Linux VPS (включая зарубежные площадки): настройка Nginx, публикация собственных веб-разработок, а также развёртывание собственных VPN-серверов по протоколам WireGuard (WG 3.1) и VLESS Reality.
-- **Фокус на реальной пользе** — делаю не «учебные макеты», а прикладные инструменты.
-- **Фундаментальное понимание кода** — прямо сейчас прохожу очное (офлайн) обучение комплексной веб-разработке с упором на серверную часть на Python. Я не пользуюсь ИИ «вслепую», а чётко понимаю, как устроен код, умею его проверять, отлаживать и доводить до стабильной работы.
-- **Быстрый рост** — активно развиваюсь как AI-разработчик, постоянно осваиваю новые технологии и готов брать ответственные задачи в сильной команде.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/spark.svg" width="18" height="18" align="absmiddle" /> <strong>Внедрение ИИ в практику</strong><br/>
+      Умные ассистенты, автоматическая диагностика и обработка данных, чтобы убирать рутину и экономить время команды.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/cube3d.svg" width="18" height="18" align="absmiddle" /> <strong>ИИ для визуала и видео</strong><br/>
+      Генерация изображений и ИИ-видеомонтаж: самостоятельно закрываю задачи по оформлению продуктов, презентаций и промо.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/globe.svg" width="18" height="18" align="absmiddle" /> <strong>Продукты под ключ</strong><br/>
+      Полный цикл: от UX/UI и фронтенда до серверной логики, БД, настройки Nginx и деплоя на Linux VPS.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/remote.svg" width="18" height="18" align="absmiddle" /> <strong>Серверная и VPN-инфраструктура</strong><br/>
+      Администрирование Linux VPS (включая зарубежные площадки), публикация сервисов и свои VPN-серверы (WireGuard, VLESS Reality).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/pc-doctor.svg" width="18" height="18" align="absmiddle" /> <strong>Фундаментальное понимание кода</strong><br/>
+      Прохожу очное обучение веб-разработке (Python backend) — проверяю, отлаживаю и довожу код до продакшена, а не использую ИИ «вслепую».
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icons/school.svg" width="18" height="18" align="absmiddle" /> <strong>Фокус на реальной пользе</strong><br/>
+      Делаю прикладные инструменты для образования, автоматизации офисов, торговли и системного администрирования.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## <img src="./assets/icons/pc-doctor.svg" width="24" height="24" align="absmiddle" /> Мои проекты — можно открыть и посмотреть своими глазами
+## <img src="./assets/icons/remote.svg" width="22" height="22" align="absmiddle" /> Витрина — живые демо
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ledovskoyai.ru/ittop/">
+        <img src="./assets/previews/classops-ad.svg" alt="ClassOps AD" width="100%" />
+      </a><br/>
+      <strong>ClassOps AD</strong><br/>
+      <sub>3D-панель управления классами (120 ПК), WinRM и ИИ-консоль</sub><br/>
+      <a href="https://ledovskoyai.ru/ittop/"><strong>Открыть демо</strong></a> · <a href="https://github.com/ledoffcomp/classops-ad">Код</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="http://166.1.18.101:8080/">
+        <img src="./assets/previews/energy-access.svg" alt="Энергия Доступ" width="100%" />
+      </a><br/>
+      <strong>Энергия Доступ</strong><br/>
+      <sub>Удалённый доступ филиалов, сеть и камеры (RBAC)</sub><br/>
+      <a href="http://166.1.18.101:8080/"><strong>Открыть демо</strong></a> <sub>(admin / admin123)</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ledovskoyai.ru">
+        <img src="./assets/previews/ledovskoyai.svg" alt="ledovskoyai.ru" width="100%" />
+      </a><br/>
+      <strong>ledovskoyai.ru</strong><br/>
+      <sub>ИИ-помощник, калькулятор сметы и онлайн-оплата</sub><br/>
+      <a href="https://ledovskoyai.ru"><strong>Открыть сайт</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## <img src="./assets/icons/pc-doctor.svg" width="22" height="22" align="absmiddle" /> Мои проекты — можно открыть и посмотреть своими глазами
 
 | Проект | Зачем создан и какую задачу решает | Посмотреть |
 | :--- | :--- | :--- |
@@ -40,7 +104,7 @@
 
 ---
 
-## <img src="./assets/icons/cert.svg" width="24" height="24" align="absmiddle" /> Обучение и сертификаты (2026)
+## <img src="./assets/icons/cert.svg" width="22" height="22" align="absmiddle" /> Обучение и сертификаты (2026)
 
 | Курс / программа | Направление и результат | Сертификат |
 | :--- | :--- | :--- |
@@ -52,6 +116,36 @@
 
 ---
 
-## Основные инструменты (для технических специалистов)
+## <img src="./assets/icons/spark.svg" width="22" height="22" align="absmiddle" /> Технологический стек
 
-`Python` · `ИИ / LLM` · `Генерация изображений и ИИ-видеомонтаж` · `Django` · `PostgreSQL / SQLite` · `TypeScript / JavaScript` · `React / Three.js` · `C# / .NET` · `Go` · `Docker` · `Nginx` · `Linux VPS / Деплой` · `VPN (WG 3.1, VLESS Reality)` · `Linux` · `Git`
+**AI & Backend**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/AI%20%2F%20LLM%20(Gemini)-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Frontend & 3D**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Infra, DevOps & Network**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_VPS-FCC624?style=flat-square&logo=linux&logoColor=black)
+![WireGuard](https://img.shields.io/badge/WireGuard_%2F_VLESS-88171A?style=flat-square&logo=wireguard&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## <img src="./assets/icons/github.svg" width="22" height="22" align="absmiddle" /> Статистика GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ledoffcomp&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07090E&title_color=38BDF8&icon_color=22D3EE&text_color=E2E8F0&locale=ru" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ledoffcomp&layout=compact&theme=tokyonight&hide_border=true&bg_color=07090E&title_color=38BDF8&text_color=E2E8F0&locale=ru" alt="Top Languages" height="165" />
+</p>

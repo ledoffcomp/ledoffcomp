@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Энергия Доступ интерфейс">
+  <rect width="360" height="190" rx="12" fill="#080D16" stroke="#334155" />
+  <rect x="1" y="1" width="358" height="24" rx="11" fill="#0F172A" />
+  <circle cx="14" cy="13" r="3.5" fill="#EF4444" />
+  <circle cx="26" cy="13" r="3.5" fill="#F59E0B" />
+  <circle cx="38" cy="13" r="3.5" fill="#10B981" />
+  <text x="54" y="16" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Энергия Доступ · Remote &amp; CCTV</text>
+
+  <!-- Камеры -->
+  <rect x="14" y="34" width="160" height="66" rx="8" fill="#0F172A" stroke="#1E293B" />
+  <text x="24" y="50" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="9" font-weight="700">CAM-01 · Филиал Север</text>
+  <rect x="24" y="58" width="64" height="32" rx="4" fill="#1E293B" />
+  <rect x="96" y="58" width="64" height="32" rx="4" fill="#1E293B" />
+  <circle cx="32" cy="66" r="2.5" fill="#EF4444" />
+  <text x="38" y="68" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="7">LIVE</text>
+
+  <rect x="186" y="34" width="160" height="66" rx="8" fill="#0F172A" stroke="#1E293B" />
+  <text x="196" y="50" fill="#34D399" font-family="ui-monospace, monospace" font-size="9" font-weight="700">RDP / VNC · Доступ</text>
+  <rect x="196" y="58" width="140" height="12" rx="3" fill="#1E293B" />
+  <rect x="196" y="76" width="100" height="12" rx="3" fill="#1E293B" />
+
+  <!-- Сеть -->
+  <rect x="14" y="110" width="332" height="66" rx="8" fill="#0B1322" stroke="#1E293B" />
+  <text x="24" y="128" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Мониторинг филиалов и прав доступа</text>
+  <rect x="24" y="138" width="96" height="24" rx="4" fill="#064E3B" stroke="#10B981" />
+  <text x="72" y="154" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, monospace" font-size="9">Филиал 1 · OK</text>
+  <rect x="132" y="138" width="96" height="24" rx="4" fill="#064E3B" stroke="#10B981" />
+  <text x="180" y="154" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, monospace" font-size="9">Филиал 2 · OK</text>
+  <rect x="240" y="138" width="96" height="24" rx="4" fill="#1E293B" stroke="#3B82F6" />
+  <text x="288" y="154" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9">RBAC · Active</text>
+</svg>
