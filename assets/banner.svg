@@ -79,7 +79,7 @@
     <circle cx="214" cy="244" r="1.9"/>
     <circle cx="268" cy="218" r="2.2"/>
   </g>
-  <text x="118" y="272" fill="#71717A" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="1.6">02 · PC DOCTOR AI</text>
+  <text x="118" y="272" fill="#71717A" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="1.6">02 · ОСНОВА</text>
 
   <!-- Правое созвездие -->
   <g stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1.2" fill="none">
