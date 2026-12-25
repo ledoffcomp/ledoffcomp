@@ -28,20 +28,20 @@
 
 | № | Проект | Что решает | Ссылки |
 | :-: | :--- | :--- | :--- |
-| **01** | **IT TOP Portal (`ClassOps AD`)** | Корпоративная веб-платформа управления ИТ-инфраструктурой и Active Directory: WinRM, Compliance Engine, PowerShell Guardrails и автоматизация задач системного администратора | [Демо](https://ledovskoyai.ru/ittop/) · [Код](https://github.com/ledoffcomp/classops-ad) |
+| **01** | **IT TOP Portal** | Корпоративная веб-платформа управления ИТ-инфраструктурой и Active Directory: WinRM, Compliance Engine, PowerShell Guardrails и автоматизация задач системного администратора | [Демо](https://ledovskoyai.ru/ittop/) · [Код](https://github.com/ledoffcomp/classops-ad) |
 | **02** | **ОСНОВА** | Простая альтернатива сложным решениям 1С | [Кейс на сайте](https://ledovskoyai.ru) |
 | **03** | **Осетия Connect** | Собственный VPN-сервис на базе VLESS Reality и WireGuard с веб-кабинетом управления подписками, устройствами и биллингом | [Кейс на сайте](https://ledovskoyai.ru) |
 | **04** | **Энергия Доступ** | Корпоративная система удалённого доступа к ПК филиалов ТК «Энергия», мониторинга локальной сети и видеонаблюдения с разграничением прав (альтернатива зарубежным сервисам) | [Кейс на сайте](https://ledovskoyai.ru) |
 | **05** | **Алания Travel** | Мультиязычная (RU/OC/EN) платформа и конструктор туров «Всё включено» в Северной Осетии с админ-панелью | [Кейс на сайте](https://ledovskoyai.ru) |
 | **06** | **lelaev.ru** | Интернет-магазин и методический центр с интерактивными 3D-моделями тренажёров, расчётом доставки СДЭК и онлайн-оплатой (54-ФЗ) | [Открыть](https://lelaev.ru) |
-| **07** | **ZANGIEV** | Личный сайт медиапроекта легендарного Виктора Зангиева | [Код](https://github.com/ledoffcomp/viktor-zangiev) |
+| **07** | **ZANGIEV** | Личный сайт медиапроекта легендарного Виктора Зангиева | [Открыть](https://viktor-zangiev.vercel.app/)) |
 
 ---
 
 ### Технологический стек
 
 **AI & Data**
-`Google Gemini API` · `LLM & Prompt Engineering` · `Python` · `PostgreSQL` · `SQLite`
+`API` · `LLM & Prompt Engineering` · `Python` · `PostgreSQL` · `SQLite`
 
 **Backend & Frontend**
 `Django` · `FastAPI` · `TypeScript` · `JavaScript` · `React` · `Node.js` · `Three.js` · `Tailwind CSS` · `C# / .NET` · `Go`
